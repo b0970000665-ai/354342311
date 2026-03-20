@@ -1,0 +1,15 @@
+<model-viewer src="Mar 20, 11_26 AM (1).glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1" auto-rotate>
+    <button class="Hotspot" slot="hotspot-1" data-position="-0.07709862466785522m -0.13687641411875506m 0.28593672181792495m" data-normal="0.19834101672921645m -0.02557603342238469m 0.9797993200636536m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">body
+        </div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>
